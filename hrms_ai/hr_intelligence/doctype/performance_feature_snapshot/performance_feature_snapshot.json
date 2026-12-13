@@ -1,0 +1,171 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "PFS-.YYYY.-",
+ "creation": "2026-09-14 00:25:00.967500",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "department",
+  "designation",
+  "analysis_period_start",
+  "analysis_period_end",
+  "attendance_rate",
+  "absence_rate",
+  "half_day_rate",
+  "late_entry_rate",
+  "early_exit_rate",
+  "average_working_hours",
+  "leave_utilization",
+  "goal_completion_rate",
+  "kra_score",
+  "appraisal_score",
+  "feedback_score",
+  "performance_trend",
+  "data_quality_score",
+  "feature_version",
+  "generated_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "label": "Designation",
+   "options": "Designation"
+  },
+  {
+   "fieldname": "analysis_period_start",
+   "fieldtype": "Date",
+   "label": "Analysis Period Start"
+  },
+  {
+   "fieldname": "analysis_period_end",
+   "fieldtype": "Date",
+   "label": "Analysis Period End"
+  },
+  {
+   "fieldname": "attendance_rate",
+   "fieldtype": "Percent",
+   "label": "Attendance Rate"
+  },
+  {
+   "fieldname": "half_day_rate",
+   "fieldtype": "Percent",
+   "label": "Half Day Rate"
+  },
+  {
+   "fieldname": "late_entry_rate",
+   "fieldtype": "Percent",
+   "label": "Late Entry Rate"
+  },
+  {
+   "fieldname": "early_exit_rate",
+   "fieldtype": "Percent",
+   "label": "Early Exit Rate"
+  },
+  {
+   "fieldname": "leave_utilization",
+   "fieldtype": "Percent",
+   "label": "Leave Utilization"
+  },
+  {
+   "fieldname": "goal_completion_rate",
+   "fieldtype": "Percent",
+   "label": "Goal Completion Rate"
+  },
+  {
+   "fieldname": "kra_score",
+   "fieldtype": "Float",
+   "label": "KRA Score"
+  },
+  {
+   "fieldname": "appraisal_score",
+   "fieldtype": "Float",
+   "label": "Appraisal Score"
+  },
+  {
+   "fieldname": "feedback_score",
+   "fieldtype": "Float",
+   "label": "Feedback Score"
+  },
+  {
+   "fieldname": "performance_trend",
+   "fieldtype": "Select",
+   "label": "Performance Trend",
+   "options": "Improving\nStable\nDeclining\nInsufficient Data"
+  },
+  {
+   "fieldname": "data_quality_score",
+   "fieldtype": "Percent",
+   "label": "Data Quality Score"
+  },
+  {
+   "fieldname": "feature_version",
+   "fieldtype": "Data",
+   "label": "Feature Version"
+  },
+  {
+   "fieldname": "generated_on",
+   "fieldtype": "Datetime",
+   "label": "Generated On"
+  },
+  {
+   "fieldname": "absence_rate",
+   "fieldtype": "Percent",
+   "label": "Absence Rate"
+  },
+  {
+   "fieldname": "average_working_hours",
+   "fieldtype": "Float",
+   "label": "Average Working Hours"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-09-14 21:10:35.790125",
+ "modified_by": "Administrator",
+ "module": "HR Intelligence",
+ "name": "Performance Feature Snapshot",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

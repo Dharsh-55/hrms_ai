@@ -1,0 +1,10 @@
+[
+  {
+    "doctype": "Role",
+    "name": "AI Service User",
+    "role_name": "AI Service User",
+    "desk_access": 0,
+    "is_custom": 1,
+    "disabled": 0
+  }
+]

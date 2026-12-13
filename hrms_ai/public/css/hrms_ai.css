@@ -1,0 +1,9 @@
+/* Minimal styling for HRMS AI panels - kept lightweight, relies on Frappe's
+   existing indicator/badge classes rather than reinventing UI components. */
+.hrms-ai-explanation {
+	white-space: pre-wrap;
+	font-family: var(--font-stack);
+	background: var(--bg-light-gray);
+	padding: 10px;
+	border-radius: 6px;
+}

@@ -1,0 +1,135 @@
+[
+  {
+    "doctype": "Custom Field",
+    "dt": "Employee",
+    "fieldname": "hrms_ai_section",
+    "label": "AI Intelligence",
+    "fieldtype": "Section Break",
+    "insert_after": "employment_details",
+    "collapsible": 1,
+    "module": "HR Intelligence",
+    "name": "Employee-hrms_ai_section"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Employee",
+    "fieldname": "latest_performance_class",
+    "label": "Latest Performance Class",
+    "fieldtype": "Select",
+    "options": "\nLow\nMedium\nHigh",
+    "insert_after": "hrms_ai_section",
+    "read_only": 1,
+    "module": "HR Intelligence",
+    "name": "Employee-latest_performance_class"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Employee",
+    "fieldname": "latest_risk_level",
+    "label": "Latest Risk Level",
+    "fieldtype": "Select",
+    "options": "\nLow\nMedium\nHigh",
+    "insert_after": "latest_performance_class",
+    "read_only": 1,
+    "module": "HR Intelligence",
+    "in_standard_filter": 1,
+    "name": "Employee-latest_risk_level"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Employee",
+    "fieldname": "hrms_ai_column_break",
+    "fieldtype": "Column Break",
+    "insert_after": "latest_risk_level",
+    "module": "HR Intelligence",
+    "name": "Employee-hrms_ai_column_break"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Employee",
+    "fieldname": "last_ai_analysis_date",
+    "label": "Last AI Analysis Date",
+    "fieldtype": "Datetime",
+    "insert_after": "hrms_ai_column_break",
+    "read_only": 1,
+    "module": "HR Intelligence",
+    "name": "Employee-last_ai_analysis_date"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Employee",
+    "fieldname": "ai_analysis_html",
+    "fieldtype": "HTML",
+    "label": "AI Performance Summary",
+    "insert_after": "last_ai_analysis_date",
+    "module": "HR Intelligence",
+    "name": "Employee-ai_analysis_html"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Appraisal",
+    "fieldname": "hrms_ai_section",
+    "label": "AI Performance Intelligence",
+    "fieldtype": "Section Break",
+    "insert_after": "final_score",
+    "collapsible": 1,
+    "module": "HR Intelligence",
+    "name": "Appraisal-hrms_ai_section"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Appraisal",
+    "fieldname": "ai_performance_analysis",
+    "label": "AI Performance Analysis",
+    "fieldtype": "Link",
+    "options": "AI Performance Analysis",
+    "insert_after": "hrms_ai_section",
+    "read_only": 1,
+    "module": "HR Intelligence",
+    "name": "Appraisal-ai_performance_analysis"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Appraisal",
+    "fieldname": "ai_analysis_status",
+    "label": "AI Analysis Status",
+    "fieldtype": "Select",
+    "options": "\nQueued\nRunning\nCompleted\nFailed",
+    "insert_after": "ai_performance_analysis",
+    "read_only": 1,
+    "module": "HR Intelligence",
+    "name": "Appraisal-ai_analysis_status"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Appraisal",
+    "fieldname": "hrms_ai_column_break",
+    "fieldtype": "Column Break",
+    "insert_after": "ai_analysis_status",
+    "module": "HR Intelligence",
+    "name": "Appraisal-hrms_ai_column_break"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Appraisal",
+    "fieldname": "ai_risk_level",
+    "label": "AI Risk Level",
+    "fieldtype": "Select",
+    "options": "\nLow\nMedium\nHigh",
+    "insert_after": "hrms_ai_column_break",
+    "read_only": 1,
+    "module": "HR Intelligence",
+    "name": "Appraisal-ai_risk_level"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Appraisal",
+    "fieldname": "ai_confidence",
+    "label": "AI Confidence",
+    "fieldtype": "Percent",
+    "insert_after": "ai_risk_level",
+    "read_only": 1,
+    "module": "HR Intelligence",
+    "name": "Appraisal-ai_confidence"
+  }
+]

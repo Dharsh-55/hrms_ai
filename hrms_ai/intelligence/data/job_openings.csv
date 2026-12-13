@@ -1,0 +1,6 @@
+job_title,designation,department,min_experience,required_skills,description
+Python Developer,Software Developer,Engineering,2,"python, django, rest api, sql, git","Build and maintain backend services and REST APIs in Python. Work with SQL databases, write unit tests and collaborate through Git based code review."
+Data Analyst,Analyst,Analytics,1,"sql, excel, power bi, python, statistics","Analyse HR and business data, build Power BI dashboards, write SQL queries and present statistical insights to stakeholders."
+HR Executive,HR Executive,Human Resources,2,"recruitment, onboarding, payroll, labour law, communication","Handle end-to-end recruitment and onboarding, coordinate payroll inputs and ensure compliance with labour law. Strong communication required."
+Frappe ERPNext Consultant,Consultant,Engineering,3,"frappe, erpnext, python, javascript, mariadb","Implement and customise ERPNext on the Frappe framework: DocTypes, server scripts, reports and integrations. MariaDB and JavaScript knowledge needed."
+Machine Learning Engineer,ML Engineer,Analytics,2,"python, machine learning, scikit-learn, pandas, statistics","Develop, evaluate and deploy machine learning models with scikit-learn and pandas. Strong statistics and model evaluation skills."

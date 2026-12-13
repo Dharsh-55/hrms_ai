@@ -1,0 +1,184 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "AI-.ANALYSIS-.####",
+ "creation": "2026-09-12 20:40:14.872520",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "analysis_date",
+  "total_attendance_days",
+  "present_days",
+  "absent_days",
+  "half_days",
+  "attendance_rate",
+  "analysis_status",
+  "analysis_message",
+  "department",
+  "branch",
+  "designation",
+  "performance_feedback_available",
+  "performance_feedback_count",
+  "average_performance_score",
+  "attendance_data_status",
+  "performance_data_status",
+  "data_quality_issues",
+  "intelligence_status",
+  "performance_assessment",
+  "risk_level",
+  "confidence_level"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee",
+   "unique": 1
+  },
+  {
+   "fieldname": "analysis_date",
+   "fieldtype": "Date",
+   "label": "Analysis Date"
+  },
+  {
+   "fieldname": "total_attendance_days",
+   "fieldtype": "Int",
+   "label": "Total Attendance Days"
+  },
+  {
+   "fieldname": "present_days",
+   "fieldtype": "Int",
+   "label": "Present Days"
+  },
+  {
+   "fieldname": "absent_days",
+   "fieldtype": "Int",
+   "label": "Absent Days"
+  },
+  {
+   "fieldname": "half_days",
+   "fieldtype": "Int",
+   "label": "Half Days"
+  },
+  {
+   "fieldname": "attendance_rate",
+   "fieldtype": "Percent",
+   "label": "Attendance Rate"
+  },
+  {
+   "fieldname": "analysis_status",
+   "fieldtype": "Select",
+   "label": "Analysis Status",
+   "options": "Insufficient Data\nReady for Analysis\nAnalysis Completed\nFailed"
+  },
+  {
+   "fieldname": "analysis_message",
+   "fieldtype": "Small Text",
+   "label": "Analysis Message"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "label": "Designation",
+   "options": "Designation"
+  },
+  {
+   "default": "0",
+   "fieldname": "performance_feedback_available",
+   "fieldtype": "Check",
+   "label": "Performance Feedback Available"
+  },
+  {
+   "fieldname": "performance_feedback_count",
+   "fieldtype": "Int",
+   "label": "Performance Feedback Count"
+  },
+  {
+   "fieldname": "average_performance_score",
+   "fieldtype": "Float",
+   "label": "Average Performance Score"
+  },
+  {
+   "fieldname": "attendance_data_status",
+   "fieldtype": "Select",
+   "label": "Attendance Data Status",
+   "options": "Sufficient\nInsufficient"
+  },
+  {
+   "fieldname": "performance_data_status",
+   "fieldtype": "Select",
+   "label": "Performance Data Status",
+   "options": "Available\nNot Available"
+  },
+  {
+   "fieldname": "data_quality_issues",
+   "fieldtype": "Text Editor",
+   "label": "Data Quality Isssues"
+  },
+  {
+   "fieldname": "intelligence_status",
+   "fieldtype": "Select",
+   "label": "Intelligence Status",
+   "options": "Not Evaluated\nPreliminary Assessment\nPrediction Completed"
+  },
+  {
+   "fieldname": "performance_assessment",
+   "fieldtype": "Text Editor",
+   "label": "Performance Assessment"
+  },
+  {
+   "fieldname": "risk_level",
+   "fieldtype": "Select",
+   "label": "Risk Level",
+   "options": "Not Determined\nLow\nMedium\nHigh"
+  },
+  {
+   "fieldname": "confidence_level",
+   "fieldtype": "Percent",
+   "label": "Confidence Level"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-09-12 21:16:26.657076",
+ "modified_by": "Administrator",
+ "module": "HR Intelligence",
+ "name": "AI Performance Analysis",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

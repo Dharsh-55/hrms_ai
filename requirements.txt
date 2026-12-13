@@ -1,0 +1,11 @@
+# NOTE: frappe and hrms are intentionally NOT listed here.
+# They must already be present in your bench (installed via
+# `bench init` / `bench get-app hrms`) - the PyPI package named
+# "frappe" is an unrelated, different package, and installing it
+# here would corrupt your bench's Python environment. Only this
+# app's own ML dependencies are listed below.
+scikit-learn>=1.3
+numpy>=1.24
+pandas>=1.5
+shap>=0.44
+joblib>=1.3

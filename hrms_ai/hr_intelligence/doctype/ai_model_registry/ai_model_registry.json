@@ -1,0 +1,210 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:model_name",
+ "creation": "2026-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "model_name",
+  "model_type",
+  "version",
+  "status",
+  "column_break_1",
+  "algorithm",
+  "global_or_local",
+  "branch",
+  "section_break_1",
+  "dataset_version",
+  "training_date",
+  "training_method",
+  "features_used",
+  "section_break_metrics",
+  "accuracy",
+  "precision_score",
+  "recall_score",
+  "column_break_metrics",
+  "f1_score",
+  "auc_score",
+  "section_break_file",
+  "model_file",
+  "model_reference",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "model_name",
+   "fieldtype": "Data",
+   "label": "Model Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "model_type",
+   "fieldtype": "Select",
+   "label": "Model Type",
+   "options": "Performance Prediction\nAttendance Risk\nRecruitment Scoring\nFederated Global",
+   "reqd": 1
+  },
+  {
+   "fieldname": "version",
+   "fieldtype": "Data",
+   "label": "Version",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nActive\nDeprecated\nArchived",
+   "default": "Draft",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "algorithm",
+   "fieldtype": "Data",
+   "label": "Algorithm"
+  },
+  {
+   "fieldname": "global_or_local",
+   "fieldtype": "Select",
+   "label": "Global / Local",
+   "options": "Local\nGlobal",
+   "default": "Local",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch",
+   "depends_on": "eval:doc.global_or_local=='Local'"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Training"
+  },
+  {
+   "fieldname": "dataset_version",
+   "fieldtype": "Data",
+   "label": "Dataset Version"
+  },
+  {
+   "fieldname": "training_date",
+   "fieldtype": "Datetime",
+   "label": "Training Date"
+  },
+  {
+   "fieldname": "training_method",
+   "fieldtype": "Select",
+   "label": "Training Method",
+   "options": "Local\nFederated (FedAvg)"
+  },
+  {
+   "fieldname": "features_used",
+   "fieldtype": "Small Text",
+   "label": "Features Used (comma separated)"
+  },
+  {
+   "fieldname": "section_break_metrics",
+   "fieldtype": "Section Break",
+   "label": "Validation Metrics"
+  },
+  {
+   "fieldname": "accuracy",
+   "fieldtype": "Percent",
+   "label": "Accuracy"
+  },
+  {
+   "fieldname": "precision_score",
+   "fieldtype": "Percent",
+   "label": "Precision"
+  },
+  {
+   "fieldname": "recall_score",
+   "fieldtype": "Percent",
+   "label": "Recall"
+  },
+  {
+   "fieldname": "column_break_metrics",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "f1_score",
+   "fieldtype": "Percent",
+   "label": "F1 Score"
+  },
+  {
+   "fieldname": "auc_score",
+   "fieldtype": "Percent",
+   "label": "AUC"
+  },
+  {
+   "fieldname": "section_break_file",
+   "fieldtype": "Section Break",
+   "label": "Model Artifact"
+  },
+  {
+   "fieldname": "model_file",
+   "fieldtype": "Attach",
+   "label": "Model File"
+  },
+  {
+   "fieldname": "model_reference",
+   "fieldtype": "Data",
+   "label": "Model Reference (storage key)"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "HR Intelligence",
+ "name": "AI Model Registry",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "AI Service User"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

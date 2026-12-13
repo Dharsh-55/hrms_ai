@@ -1,0 +1,131 @@
+{
+ "actions": [],
+ "autoname": "format:FED-{#####}",
+ "creation": "2026-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "round_count",
+  "aggregation_strategy",
+  "status",
+  "column_break_1",
+  "started_at",
+  "completed_at",
+  "global_model",
+  "section_break_1",
+  "participating_branches",
+  "section_break_2",
+  "round_log",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "round_count",
+   "fieldtype": "Int",
+   "label": "Rounds",
+   "default": "3",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "aggregation_strategy",
+   "fieldtype": "Select",
+   "label": "Aggregation Strategy",
+   "options": "FedAvg",
+   "default": "FedAvg",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Queued\nRunning\nCompleted\nFailed",
+   "default": "Queued",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "started_at",
+   "fieldtype": "Datetime",
+   "label": "Started At"
+  },
+  {
+   "fieldname": "completed_at",
+   "fieldtype": "Datetime",
+   "label": "Completed At"
+  },
+  {
+   "fieldname": "global_model",
+   "fieldtype": "Link",
+   "label": "Resulting Global Model",
+   "options": "AI Model Registry"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Participating Branches"
+  },
+  {
+   "fieldname": "participating_branches",
+   "fieldtype": "Table",
+   "label": "Participating Branches",
+   "options": "Federated Training Branch"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break",
+   "label": "Round Log"
+  },
+  {
+   "fieldname": "round_log",
+   "fieldtype": "Code",
+   "label": "Round Log (JSON)",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "HR Intelligence",
+ "name": "Federated Training Run",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
